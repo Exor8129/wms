@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 540" width="360" height="540">
+
+  <style>
+    .bin { stroke:#111; stroke-width:1; cursor:pointer; }
+    .empty { fill:#E5E7EB; }
+    .full { fill:#22C55E; }
+    .partial { fill:#FACC15; }
+    .damaged { fill:#EF4444; }
+    .blocked { fill:#6B7280; }
+    .frame { fill:none; stroke:#111; stroke-width:2; }
+    .label { font-size:12px; font-family:Arial; fill:#111; }
+  </style>
+
+  <!-- Rack Frame -->
+  <rect class="frame" x="5" y="5" width="350" height="530"/>
+
+  <!-- LEVEL 3 -->
+  <g transform="translate(0,0)">
+    <rect class="bin empty" x="10" y="10" width="50" height="140" data-bin="L3-C1-B1"/>
+    <rect class="bin full" x="65" y="10" width="50" height="140" data-bin="L3-C1-B2"/>
+
+    <rect class="bin partial" x="125" y="10" width="50" height="140" data-bin="L3-C2-B1"/>
+    <rect class="bin damaged" x="180" y="10" width="50" height="140" data-bin="L3-C2-B2"/>
+
+    <rect class="bin empty" x="240" y="10" width="50" height="140" data-bin="L3-C3-B1"/>
+    <rect class="bin empty" x="295" y="10" width="50" height="140" data-bin="L3-C3-B2"/>
+  </g>
+
+  <!-- LEVEL 2 -->
+  <g transform="translate(0,180)">
+    <rect class="bin full" x="10" y="10" width="50" height="140" data-bin="L2-C1-B1"/>
+    <rect class="bin empty" x="65" y="10" width="50" height="140" data-bin="L2-C1-B2"/>
+
+    <rect class="bin blocked" x="125" y="10" width="50" height="140" data-bin="L2-C2-B1"/>
+    <rect class="bin empty" x="180" y="10" width="50" height="140" data-bin="L2-C2-B2"/>
+
+    <rect class="bin full" x="240" y="10" width="50" height="140" data-bin="L2-C3-B1"/>
+    <rect class="bin empty" x="295" y="10" width="50" height="140" data-bin="L2-C3-B2"/>
+  </g>
+
+  <!-- LEVEL 1 -->
+  <g transform="translate(0,360)">
+    <rect class="bin empty" x="10" y="10" width="50" height="140" data-bin="L1-C1-B1"/>
+    <rect class="bin full" x="65" y="10" width="50" height="140" data-bin="L1-C1-B2"/>
+
+    <rect class="bin empty" x="125" y="10" width="50" height="140" data-bin="L1-C2-B1"/>
+    <rect class="bin empty" x="180" y="10" width="50" height="140" data-bin="L1-C2-B2"/>
+
+    <rect class="bin damaged" x="240" y="10" width="50" height="140" data-bin="L1-C3-B1"/>
+    <rect class="bin empty" x="295" y="10" width="50" height="140" data-bin="L1-C3-B2"/>
+  </g>
+
+</svg>

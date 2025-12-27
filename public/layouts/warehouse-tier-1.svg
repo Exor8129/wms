@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+
+  <style>
+    .rack { fill:#E5E7EB; stroke:#111; stroke-width:2; cursor:pointer; }
+    .rack:hover { fill:#CBD5E1; }
+    .label { font-size:14px; font-family:Arial; fill:#111; }
+    .bg { fill:#F9FAFB; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="1200" height="600"/>
+
+  <!-- RACK A -->
+  <rect class="rack" x="100" y="100" width="140" height="350" data-rack-id="RACK-A"/>
+  <text class="label" x="120" y="90">RACK A</text>
+
+  <!-- RACK B -->
+  <rect class="rack" x="300" y="100" width="140" height="350" data-rack-id="RACK-B"/>
+  <text class="label" x="320" y="90">RACK B</text>
+
+  <!-- RACK C -->
+  <rect class="rack" x="500" y="100" width="140" height="350" data-rack-id="RACK-C"/>
+  <text class="label" x="520" y="90">RACK C</text>
+
+  <!-- RACK D -->
+  <rect class="rack" x="700" y="100" width="140" height="350" data-rack-id="RACK-D"/>
+  <text class="label" x="720" y="90">RACK D</text>
+
+</svg>

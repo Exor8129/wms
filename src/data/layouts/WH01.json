@@ -1,0 +1,240 @@
+[
+  {
+    "tierCode": "T01",
+    "columns": "6",
+    "rows": "4",
+    "gapX": 12,
+    "gapY": 12,
+    "racks": [
+      {
+        "id": "1-1",
+        "x": 1,
+        "y": 1,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R04"
+      },
+      {
+        "id": "2-1",
+        "x": 2,
+        "y": 1,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "3-1",
+        "x": 3,
+        "y": 1,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R05"
+      },
+      {
+        "id": "4-1",
+        "x": 4,
+        "y": 1,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R10"
+      },
+      {
+        "id": "5-1",
+        "x": 5,
+        "y": 1,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "6-1",
+        "x": 6,
+        "y": 1,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R11"
+      },
+      {
+        "id": "1-2",
+        "x": 1,
+        "y": 2,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R03"
+      },
+      {
+        "id": "2-2",
+        "x": 2,
+        "y": 2,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "3-2",
+        "x": 3,
+        "y": 2,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R06"
+      },
+      {
+        "id": "4-2",
+        "x": 4,
+        "y": 2,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R09"
+      },
+      {
+        "id": "5-2",
+        "x": 5,
+        "y": 2,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "6-2",
+        "x": 6,
+        "y": 2,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R12"
+      },
+      {
+        "id": "1-3",
+        "x": 1,
+        "y": 3,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R02"
+      },
+      {
+        "id": "2-3",
+        "x": 2,
+        "y": 3,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "3-3",
+        "x": 3,
+        "y": 3,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R07"
+      },
+      {
+        "id": "4-3",
+        "x": 4,
+        "y": 3,
+        "isAisle": false,
+        "isVacant": true,
+        "isDeleted": false,
+        "rackCode": "FSA 02"
+      },
+      {
+        "id": "5-3",
+        "x": 5,
+        "y": 3,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "6-3",
+        "x": 6,
+        "y": 3,
+        "isAisle": false,
+        "isVacant": true,
+        "isDeleted": false,
+        "rackCode": "FSA 03"
+      },
+      {
+        "id": "1-4",
+        "x": 1,
+        "y": 4,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R01"
+      },
+      {
+        "id": "2-4",
+        "x": 2,
+        "y": 4,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "3-4",
+        "x": 3,
+        "y": 4,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": "R08"
+      },
+      {
+        "id": "4-4",
+        "x": 4,
+        "y": 4,
+        "isAisle": false,
+        "isVacant": true,
+        "isDeleted": false,
+        "rackCode": "FSA 01"
+      },
+      {
+        "id": "5-4",
+        "x": 5,
+        "y": 4,
+        "isAisle": true,
+        "isVacant": false,
+        "isDeleted": false,
+        "rackCode": ""
+      },
+      {
+        "id": "6-4",
+        "x": 6,
+        "y": 4,
+        "isAisle": false,
+        "isVacant": false,
+        "isDeleted": true,
+        "rackCode": ""
+      }
+    ],
+    "aisles": [
+      {
+        "name": "Aisle 1",
+        "type": "col",
+        "index": 5
+      },
+      {
+        "name": "Aisle 2",
+        "type": "col",
+        "index": 2
+      }
+    ],
+    "generated": true
+  }
+]
